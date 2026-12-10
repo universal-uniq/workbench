@@ -1,5 +1,5 @@
 # Верстак
-
+https://universal-uniq.github.io/workbench/ & https://workbench-healthy.vercel.app/
 Статический каталог полезных программ для Windows, Linux и macOS. Работает на GitHub Pages: без сборки, без фреймворков, без аналитики.
 
 Сайт читает два текстовых файла и строит карточки на странице: `source.txt` (программы) и `source-prompts.txt` (промпты). Ссылки ведут на официальные сайты и репозитории проектов.
